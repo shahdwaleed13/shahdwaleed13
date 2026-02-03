@@ -1,9 +1,9 @@
 <div align="center">
-	<img src="https://capsule-render.vercel.app/api?type=waving&height=350&color=0:FF006E,25:FB5607,50:FFBE0B,75:00D9FF,100:2575fc&text=Waleed%20Shahd&fontAlign=50&fontAlignY=35&fontSize=70&fontColor=ffffff&desc=✨%20Creative%20Developer%20%7C%20Web%20Alchemist%20%7C%20Motion%20Architect%20✨&descAlign=50&descAlignY=75&animation=blinking&stroke=4" alt="Hero banner" />
+	<img src="https://capsule-render.vercel.app/api?type=waving&height=350&color=0:FF006E,25:FB5607,50:FFBE0B,75:00D9FF,100:2575fc&text=Shahd%20Waleed&fontAlign=50&fontAlignY=35&fontSize=70&fontColor=ffffff&desc=✨%20Creative%20Developer%20%7C%20Web%20Alchemist%20%7C%20Motion%20Architect%20✨&descAlign=50&descAlignY=75&animation=blinking&stroke=4" alt="Hero banner" />
 </div>
 
 <h1 align="center">
-	<img src="https://readme-typing-svg.demolab.com?font=Space+Mono&size=40&duration=4500&pause=600&color=FF006E&center=true&vCenter=true&width=600&height=60&lines=👋+Welcome+to+My+Creative+Universe;🎨+Crafting+Digital+Masterpieces;💎+Code+%2B+Art+%3D+Magic" alt="Hey I'm Shahd Waleed" />
+	<img src="https://readme-typing-svg.demolab.com?font=Space+Mono&size=40&duration=4500&pause=600&color=FF006E&center=true&vCenter=true&width=600&height=60&lines=👋+Welcome+to+My+Creative+Universe;🎨+Crafting+Digital+Masterpieces;💎+Code+%2B+Art+%3D+Magic" alt="Hey I'm Shahd" />
 </h1>
 
 <p align="center">
