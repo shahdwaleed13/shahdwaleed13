@@ -1,13 +1,13 @@
 <div align="center">
-	<img src="https://capsule-render.vercel.app/api?type=waving&height=300&color=0:FF006E,50:FB5607,100:FFBE0B&text=Waleed%20Shahd&fontAlign=50&fontAlignY=40&fontSize=60&fontColor=ffffff&desc=Creative%20Developer%20%7C%20Web%20Alchemist&descAlign=50&descAlignY=70&animation=blinking&stroke=3" alt="Hero banner" />
+	<img src="https://capsule-render.vercel.app/api?type=waving&height=350&color=0:FF006E,25:FB5607,50:FFBE0B,75:00D9FF,100:2575fc&text=Waleed%20Shahd&fontAlign=50&fontAlignY=35&fontSize=70&fontColor=ffffff&desc=✨%20Creative%20Developer%20%7C%20Web%20Alchemist%20%7C%20Motion%20Architect%20✨&descAlign=50&descAlignY=75&animation=blinking&stroke=4" alt="Hero banner" />
 </div>
 
 <h1 align="center">
-	<img src="https://readme-typing-svg.demolab.com?font=Courier+New&size=32&duration=4000&pause=500&color=FF006E&center=true&vCenter=true&width=500&height=50&lines=Hey%2C+I'm+Shahd+%F0%9F%91%8B" alt="Hey I'm Shahd" />
+	<img src="https://readme-typing-svg.demolab.com?font=Space+Mono&size=40&duration=4500&pause=600&color=FF006E&center=true&vCenter=true&width=600&height=60&lines=👋+Welcome+to+My+Creative+Universe;🎨+Crafting+Digital+Masterpieces;💎+Code+%2B+Art+%3D+Magic" alt="Hey I'm Shahd" />
 </h1>
 
 <p align="center">
-	<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=4000&pause=800&color=00D9FF&center=true&vCenter=true&width=900&height=70&lines=Building+experiences+that+dance+%F0%9F%92%83;Frontend+engineer+%2B+Creative+coder;Motion+design+obsessed+%E2%9C%A8;Turning+ideas+into+pixel+magic+%F0%9F%AA%84" alt="Animated headline" />
+	<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=4000&pause=800&color=00D9FF&center=true&vCenter=true&width=900&height=70&lines=Building+experiences+that+dance+%F0%9F%92%83;Frontend+engineer+%2B+Creative+coder;Motion+design+obsessed+%E2%9C%A8;Turning+ideas+into+pixel+magic+%F0%9F%AA%84" alt="Animated headline" />
 </p>
 
 <br/>
@@ -17,15 +17,22 @@
 	<img src="https://img.shields.io/badge/⚡_Energy-FFBE0B?style=for-the-badge&logoColor=000" alt="Vibes badge" />
 	<img src="https://img.shields.io/badge/🌍_Cairo-00D9FF?style=for-the-badge&logoColor=white" alt="Location badge" />
 	<img src="https://img.shields.io/badge/✨_Web_Magic-FB5607?style=for-the-badge&logoColor=white" alt="Specialty badge" />
+	<br>
+	<img src="https://img.shields.io/badge/💎_Premium_Work-2575fc?style=for-the-badge&logoColor=white" alt="Quality badge" />
+	<img src="https://img.shields.io/badge/🔥_Status-Active-00ff00?style=for-the-badge&logoColor=white" alt="Status badge" />
+	<img src="https://img.shields.io/badge/🎯_Focus-Pixel%20Perfect-6a11cb?style=for-the-badge&logoColor=white" alt="Focus badge" />
 </div>
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbac4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider" />
 
 ### 🔥 Current Pulse
-- 🌀 Blending cinematic visuals with performant web apps so the experience feels alive.
-- 🎯 Currently shaping a new portfolio platform that merges storytelling, motion, and data.
-- 🌱 Deep-diving into WebGL shaders, WASM audio toys, and creative coding playgrounds.
-- 🤝 Open to collabs that stretch imagination--augmented reality intros, kinetic typography, immersive docs.
+
+> **Building the future one pixel at a time** — I specialize in creating immersive digital experiences that blend cutting-edge technology with artistic vision. Every project is a canvas; every line of code is a brushstroke.
+
+- 🌀 **Cinematic Web Experiences** — Blending performant architecture with stunning visuals so every interaction feels intentional
+- 🎯 **Portfolio Platform in Motion** — Crafting a next-gen portfolio that merges storytelling, data visualization, and fluid animations
+- 🌱 **Creative Coding Laboratory** — Exploring WebGL shaders, WASM audio toys, generative algorithms, and interactive installations
+- 🤝 **Collaborative Magic** — Seeking partnerships for AR experiences, kinetic typography, immersive documentaries, and boundary-pushing web projects
 
 ### ✨ Showcase Gallery
 <table>
@@ -41,6 +48,20 @@
 			<p><strong>Live creative dashboard that turns product analytics into animated art boards.</strong></p>
 			<p><code>Astro</code> · <code>D3</code> · <code>Supabase</code></p>
 			<p><a href="https://github.com/shahdwaleed13/pulseboard">🎨 Open project</a></p>
+		</td>
+	</tr>
+	<tr>
+		<td width="50%">
+			<h3>🎪 ChromaFlow</h3>
+			<p><strong>Gradient animation toolkit generating luminous color transitions with AI-powered palettes.</strong></p>
+			<p><code>React</code> · <code>Canvas API</code> · <code>ML</code></p>
+			<p><a href="https://github.com/shahdwaleed13/chromaflow">✨ View it</a></p>
+		</td>
+		<td width="50%">
+			<h3>🌊 MotionLab</h3>
+			<p><strong>Open-source motion library with 100+ pre-built animations and interactive designer.</strong></p>
+			<p><code>TypeScript</code> · <code>Framer</code> · <code>Storybook</code></p>
+			<p><a href="https://github.com/shahdwaleed13/motionlab">🎬 Discover</a></p>
 		</td>
 	</tr>
 </table>
@@ -63,8 +84,6 @@
 	<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=fff" alt="Node.js" />
 </div>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbac4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider" />
-
 ### 📊 Analytics & Activity
 <div align="center">
 	<img src="https://github-readme-stats.vercel.app/api?username=shahdwaleed13&show_icons=true&theme=radical&hide_border=true&custom_title=📈%20Code%20Pulse&icon_color=FF006E" alt="GitHub stats" />
@@ -75,15 +94,15 @@
 	<img src="https://github-readme-activity-graph.vercel.app/graph?username=shahdwaleed13&theme=radical&custom_title=🐍%20Contribution%20Snake&hide_border=true" alt="Activity graph" />
 </div>
 
-<div align="center">
-	<img src="https://user-images.githubusercontent.com/73097560/115834477-dbac4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider" />
-</div>
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbac4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider" />
 
 ### 🎮 Toolbox Playlist
 - **⚙️ Design Systems** → token-driven typography, layered grids, responsive lighting, variable fonts.
 - **🧪 Experiments** → shader doodles, procedurally generated patterns, sonic visualizers, generative art.
 - **🚀 Shipping** → accessible components, clean data contracts, observability wiring, performance optimization.
 - **🎬 Motion** → scroll animations, parallax effects, 3D transforms, micro-interactions.
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbac4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider" />
 
 ### 🚀 Let's Connect & Create
 <div align="center">
