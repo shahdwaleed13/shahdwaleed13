@@ -1,5 +1,5 @@
 <div align="center">
-	<img src="https://capsule-render.vercel.app/api?type=waving&height=350&color=0:FF006E,25:FB5607,50:FFBE0B,75:00D9FF,100:2575fc&text=Shahd%20Waleed&fontAlign=50&fontAlignY=35&fontSize=70&fontColor=ffffff&desc=✨%20Creative%20Developer%20%7C%20Web%20Alchemist%20%7C%20Motion%20Architect%20✨&descAlign=50&descAlignY=75&animation=blinking&stroke=4" alt="Hero banner" />
+	<img src="assets/banner.svg" alt="Hero banner" />
 </div>
 
 <h1 align="center">
@@ -23,7 +23,15 @@
 	<img src="https://img.shields.io/badge/🎯_Focus-Pixel%20Perfect-6a11cb?style=for-the-badge&logoColor=white" alt="Focus badge" />
 </div>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbac4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider" />
+<div align="center" style="margin-top:18px;">
+	<img src="assets/emblem.svg" width="140" alt="emblem" />
+</div>
+
+<img src="assets/divider.svg" width="100%" alt="divider" />
+
+**Contents**: <a href="#current-pulse">Pulse</a> • <a href="#showcase-gallery">Showcase</a> • <a href="#tech-arsenal">Tech</a> • <a href="#analytics--activity">Activity</a> • <a href="#connect">Connect</a>
+
+---
 
 ### 🔥 Current Pulse
 
@@ -68,7 +76,7 @@
 
 > 💬 **"Design is how it works"** — I obsess over the tiny beats, easing curves, and responsive choreography that make interfaces feel alive and intentional.
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbac4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider" />
+<img src="assets/divider.svg" width="100%" alt="divider" />
 
 ### 🛠️ Tech Arsenal
 <div align="center">
@@ -91,10 +99,12 @@
 </div>
 
 <div align="center">
+	<img src="assets/contribution-snake.svg" alt="contribution snake animation" />
+	<br/>
 	<img src="https://github-readme-activity-graph.vercel.app/graph?username=shahdwaleed13&theme=radical&custom_title=🐍%20Contribution%20Snake&hide_border=true" alt="Activity graph" />
 </div>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbac4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider" />
+<img src="assets/divider.svg" width="100%" alt="divider" />
 
 ### 🎮 Toolbox Playlist
 - **⚙️ Design Systems** → token-driven typography, layered grids, responsive lighting, variable fonts.
