@@ -3,7 +3,7 @@
 </div>
 
 <h1 align="center">
-	<img src="https://readme-typing-svg.demolab.com?font=Space+Mono&size=40&duration=4500&pause=600&color=FF006E&center=true&vCenter=true&width=600&height=60&lines=👋+Welcome+to+My+Creative+Universe;🎨+Crafting+Digital+Masterpieces;💎+Code+%2B+Art+%3D+Magic" alt="Hey I'm Shahd" />
+	<img src="https://readme-typing-svg.demolab.com?font=Space+Mono&size=40&duration=4500&pause=600&color=FF006E&center=true&vCenter=true&width=600&height=60&lines=👋+Welcome+to+My+Creative+Universe;🎨+Crafting+Digital+Masterpieces;💎+Code+%2B+Art+%3D+Magic" alt="Hey I'm Shahd Waleed" />
 </h1>
 
 <p align="center">
